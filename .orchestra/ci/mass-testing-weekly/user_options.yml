@@ -2,14 +2,17 @@
 ---
 #@overlay/match missing_ok=True
 remote_base_urls:
-  - public: https://github.com/revng
+  - public: https://github.com/mrjackv
+  - revng_public: https://github.com/revng
 
 #@overlay/match missing_ok=True
 binary_archives:
-  - public: https://rev.ng/gitlab/revng/binary-archives.git
+  - public: https://rev.ng/gitlab/jackv/binary-archives-public.git
+  - revng_public: https://rev.ng/gitlab/revng/binary-archives.git
 
 #@overlay/replace
 branches:
+  - feature/invalidation-improvements
   - develop
 
 #@overlay/replace
